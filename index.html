@@ -1,0 +1,2129 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#07111c" />
+    <meta
+      name="description"
+      content="Diagnostic gratuit pour entraîneurs de football. 500 séances prêtes à l'emploi, en PDF, classées par catégorie. Paiement unique en euros."
+    />
+    <meta name="robots" content="index,follow" />
+    <meta
+      property="og:title"
+      content="500 séances d'entraînement de football"
+    />
+    <meta
+      property="og:description"
+      content="Cinq questions, puis la méthode pour arriver au terrain avec une séance déjà écrite. Paiement unique en euros."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <title>
+      500 séances d'entraînement de football | Diagnostic entraîneur
+    </title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307111c'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23c6f54a' stroke-width='2'/%3E%3Cpath d='M16 9v14M9 16h14' stroke='%23c6f54a' stroke-width='1.4'/%3E%3C/svg%3E"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.45;
+        color: #f4f7fb;
+        background: #07111c;
+        -webkit-tap-highlight-color: transparent;
+      }
+      img,
+      svg {
+        max-width: 100%;
+        display: block;
+      }
+      button,
+      a {
+        font: inherit;
+      }
+      button {
+        cursor: pointer;
+      }
+      h1,
+      h2,
+      h3,
+      p,
+      figure {
+        margin: 0;
+      }
+      em {
+        font-style: normal;
+      }
+      .sr {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        border: 0;
+      }
+      .screen {
+        display: none;
+      }
+      .screen.is-on {
+        display: block;
+      }
+      .screen-app.is-on {
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: calc(16px + env(safe-area-inset-top)) 0
+          calc(28px + env(safe-area-inset-bottom));
+      }
+      .wrap {
+        width: min(480px, 100%);
+        margin: 0 auto;
+        padding: 0 18px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        font-size: 12px;
+        text-transform: uppercase;
+      }
+      .brand i {
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        border: 2px solid #c6f54a;
+        display: inline-block;
+        position: relative;
+      }
+      .brand i::before,
+      .brand i::after {
+        content: "";
+        position: absolute;
+        background: #c6f54a;
+      }
+      .brand i::before {
+        left: 9px;
+        top: 3px;
+        width: 2px;
+        height: 14px;
+      }
+      .brand i::after {
+        top: 9px;
+        left: 3px;
+        width: 14px;
+        height: 2px;
+      }
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        border: 1px solid rgba(198, 245, 74, 0.45);
+        color: #c6f54a;
+        border-radius: 999px;
+        padding: 6px 10px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+      .pts {
+        background: rgba(198, 245, 74, 0.12);
+        color: #c6f54a;
+        border-radius: 999px;
+        padding: 6px 10px;
+        font-size: 13px;
+        font-weight: 800;
+      }
+      h1 {
+        font-size: clamp(1.7rem, 7.4vw, 2.15rem);
+        line-height: 1.12;
+        letter-spacing: -0.03em;
+        font-weight: 800;
+        margin: 14px 0 10px;
+      }
+      h1 em,
+      h2 em {
+        color: #c6f54a;
+      }
+      .lead {
+        color: #c5d2df;
+        font-size: 1.02rem;
+      }
+      .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        min-height: 56px;
+        border: 0;
+        border-radius: 14px;
+        padding: 14px 16px;
+        background: linear-gradient(180deg, #d6ff73, #b0e428);
+        color: #122006;
+        font-weight: 800;
+        text-decoration: none;
+        text-align: center;
+        box-shadow: 0 8px 22px rgba(182, 242, 60, 0.22);
+      }
+      .btn:active {
+        transform: scale(0.985);
+      }
+      .btn.dark {
+        background: #102018;
+        color: #f4f7fb;
+        box-shadow: none;
+        border: 1px solid rgba(16, 32, 24, 0.15);
+      }
+      .micro {
+        color: #9aafc3;
+        font-size: 0.9rem;
+        text-align: center;
+        margin-top: 10px;
+      }
+      .stage {
+        position: relative;
+        margin: 14px 0 2px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .stage::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 22px;
+        background: linear-gradient(transparent, #07111c);
+        pointer-events: none;
+      }
+      .marquee {
+        overflow: hidden;
+        -webkit-mask-image: linear-gradient(
+          90deg,
+          transparent,
+          #000 4%,
+          #000 96%,
+          transparent
+        );
+        mask-image: linear-gradient(
+          90deg,
+          transparent,
+          #000 4%,
+          #000 96%,
+          transparent
+        );
+      }
+      .marquee-track {
+        display: flex;
+        width: max-content;
+        animation: reel 18s linear infinite;
+        will-change: transform;
+      }
+      .marquee-back .marquee-track {
+        animation-duration: 26s;
+        animation-direction: reverse;
+      }
+      .stage:active .marquee-track {
+        animation-play-state: paused;
+      }
+      .reel {
+        display: flex;
+        gap: 12px;
+        padding-right: 12px;
+      }
+      .shot {
+        position: relative;
+        width: min(78vw, 300px);
+        height: 176px;
+        flex: none;
+        border-radius: 18px;
+        overflow: hidden;
+        background: #12263a;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+        border: 1px solid rgba(198, 245, 74, 0.35);
+      }
+      .marquee-back .shot {
+        height: 132px;
+        width: min(62vw, 240px);
+        opacity: 0.92;
+      }
+      .shot img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .shot b {
+        position: absolute;
+        left: 8px;
+        bottom: 8px;
+        max-width: calc(100% - 16px);
+        background: rgba(7, 17, 28, 0.82);
+        color: #fff;
+        font-size: 13px;
+        font-weight: 800;
+        line-height: 1.2;
+        padding: 6px 9px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+      }
+      @keyframes reel {
+        to {
+          transform: translateX(-50%);
+        }
+      }
+      .back {
+        appearance: none;
+        background: none;
+        border: 0;
+        color: #9aafc3;
+        padding: 8px 0;
+        font-weight: 700;
+      }
+      .kicker {
+        color: #c6f54a;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        margin: 8px 0;
+      }
+      h2 {
+        font-size: clamp(1.35rem, 6vw, 1.7rem);
+        line-height: 1.18;
+        letter-spacing: -0.03em;
+        font-weight: 800;
+      }
+      .track {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 6px;
+        margin: 14px 0;
+      }
+      .track span {
+        height: 5px;
+        border-radius: 99px;
+        background: rgba(255, 255, 255, 0.12);
+      }
+      .track span.done,
+      .track span.now {
+        background: #c6f54a;
+      }
+      .opts {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 16px;
+      }
+      .opt {
+        appearance: none;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-align: left;
+        min-height: 58px;
+        padding: 12px 14px;
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.03);
+        color: #f4f7fb;
+        font-weight: 700;
+      }
+      .opt-ico {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        display: grid;
+        place-items: center;
+        background: rgba(198, 245, 74, 0.1);
+        color: #c6f54a;
+        flex: none;
+      }
+      .opt-ico svg {
+        width: 22px;
+        height: 22px;
+      }
+      .opt.is-on {
+        border-color: #c6f54a;
+        background: rgba(198, 245, 74, 0.14);
+      }
+      .opt:active {
+        transform: scale(0.985);
+      }
+      .card {
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 22px;
+        padding: 18px;
+      }
+      .gauge-wrap {
+        width: 148px;
+        height: 148px;
+        margin: 8px auto 12px;
+        position: relative;
+      }
+      .gauge {
+        width: 148px;
+        height: 148px;
+      }
+      .ring-bg,
+      .ring {
+        fill: none;
+        stroke-width: 8;
+      }
+      .ring-bg {
+        stroke: rgba(255, 255, 255, 0.1);
+      }
+      .ring {
+        stroke: #c6f54a;
+        stroke-linecap: round;
+        stroke-dasharray: 326.73;
+        stroke-dashoffset: 326.73;
+        transform: rotate(-90deg);
+        transform-origin: 50% 50%;
+      }
+      .gauge-num {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+      .gauge-num strong {
+        font-size: 2.4rem;
+        letter-spacing: -0.04em;
+        line-height: 1;
+      }
+      .gauge-num span {
+        color: #9aafc3;
+        font-size: 0.8rem;
+      }
+      .center {
+        text-align: center;
+      }
+      .chip {
+        display: inline-block;
+        background: rgba(198, 245, 74, 0.12);
+        color: #d8ff8a;
+        border-radius: 999px;
+        padding: 6px 10px;
+        font-size: 0.85rem;
+        font-weight: 700;
+      }
+      .checks {
+        list-style: none;
+        padding: 0;
+        margin: 14px 0;
+      }
+      .checks li {
+        position: relative;
+        padding: 8px 0 8px 28px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .checks li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 12px;
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background: #c6f54a;
+      }
+      .checks li::after {
+        content: "";
+        position: absolute;
+        left: 5px;
+        top: 16px;
+        width: 5px;
+        height: 3px;
+        border-left: 2px solid #122006;
+        border-bottom: 2px solid #122006;
+        transform: rotate(-45deg);
+      }
+      .float-pts {
+        position: fixed;
+        z-index: 40;
+        transform: translate(-50%, 0);
+        background: #c6f54a;
+        color: #122006;
+        font-weight: 800;
+        font-size: 13px;
+        padding: 4px 8px;
+        border-radius: 999px;
+        pointer-events: none;
+        animation: up 0.7s ease forwards;
+      }
+      @keyframes up {
+        to {
+          transform: translate(-50%, -36px);
+          opacity: 0;
+        }
+      }
+      .confetti-layer {
+        position: fixed;
+        inset: 0;
+        z-index: 80;
+        overflow: hidden;
+        pointer-events: none;
+      }
+      .conf {
+        position: absolute;
+        top: 0;
+        display: block;
+      }
+      .offer-dark {
+        background:
+          radial-gradient(900px 420px at 50% -10%, #16324c 0%, transparent 60%),
+          #07111c;
+        padding: calc(14px + env(safe-area-inset-top)) 0 36px;
+      }
+      .offer-light {
+        background: #f3f6f1;
+        color: #142018;
+        border-radius: 28px 28px 0 0;
+        margin-top: -18px;
+        padding: 22px 0 calc(110px + env(safe-area-inset-bottom));
+      }
+      .offer-light h2 em {
+        color: #3f7a08;
+      }
+      .datebar {
+        background: #ff5d3a;
+        color: #fff;
+        text-align: center;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.03em;
+        text-transform: uppercase;
+        padding: 9px 12px;
+        white-space: nowrap;
+      }
+      .player-slot {
+        width: min(100%, 400px);
+        margin: 14px auto 0;
+        border-radius: 16px;
+        overflow: hidden;
+        background: #000;
+      }
+      .sound {
+        text-align: center;
+        color: #c5d2df;
+        font-size: 0.92rem;
+        margin-top: 10px;
+      }
+      .light-lead {
+        color: #3d4a40;
+      }
+      .block {
+        margin-top: 28px;
+      }
+      .sheets {
+        display: flex;
+        gap: 12px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding: 4px 18px 8px;
+        scrollbar-width: none;
+      }
+      .sheets::-webkit-scrollbar {
+        display: none;
+      }
+      .sheet {
+        min-width: 86%;
+        scroll-snap-align: center;
+        background: #fff;
+        color: #142018;
+        border-radius: 18px;
+        padding: 14px;
+        box-shadow: 0 10px 28px rgba(16, 32, 20, 0.06);
+      }
+      .sheet-top {
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: #3f7a08;
+      }
+      .sheet h3 {
+        font-size: 1.12rem;
+        margin: 6px 0;
+      }
+      .meta {
+        color: #5c6b60;
+        font-size: 0.9rem;
+      }
+      .pitch {
+        height: 112px;
+        border-radius: 12px;
+        margin: 10px 0;
+        position: relative;
+        background:
+          linear-gradient(#fff, #fff) center/2px 100% no-repeat,
+          linear-gradient(#fff, #fff) center/46% 2px no-repeat,
+          #1f7a3a;
+      }
+      .dot {
+        position: absolute;
+        width: 11px;
+        height: 11px;
+        border-radius: 50%;
+        background: #fff;
+      }
+      .dot.b {
+        background: #102018;
+      }
+      .ball {
+        position: absolute;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #c6f54a;
+      }
+      .hint {
+        color: #5c6b60;
+        font-size: 0.85rem;
+        padding: 0 18px;
+      }
+      .grid {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .bonus,
+      .why,
+      .quote,
+      .plan,
+      .guarantee {
+        background: #fff;
+        border-radius: 18px;
+        padding: 16px;
+        box-shadow: 0 8px 24px rgba(16, 32, 20, 0.05);
+      }
+      .tag {
+        display: inline-block;
+        background: #e9f8c8;
+        color: #2d6204;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        border-radius: 999px;
+        padding: 4px 8px;
+      }
+      .bonus h3,
+      .why h3,
+      .plan h3 {
+        font-size: 1.05rem;
+        margin: 6px 0;
+      }
+      .muted {
+        color: #5c6b60;
+        font-size: 0.95rem;
+      }
+      .old {
+        color: #8b9788;
+        text-decoration: line-through;
+        font-weight: 700;
+        margin-right: 6px;
+      }
+      [data-off] {
+        display: inline-block;
+        background: #e9f8c8;
+        color: #2d6204;
+        font-weight: 800;
+        font-size: 12px;
+        border-radius: 999px;
+        padding: 3px 8px;
+        vertical-align: 2px;
+      }
+      .price {
+        font-size: 2.5rem;
+        letter-spacing: -0.04em;
+        font-weight: 800;
+        line-height: 1;
+        margin: 6px 0;
+      }
+      .plan-best {
+        border: 2px solid #b6e23a;
+        position: relative;
+      }
+      .ribbon {
+        position: absolute;
+        top: -12px;
+        right: 14px;
+        background: #102018;
+        color: #c6f54a;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.05em;
+        border-radius: 999px;
+        padding: 5px 8px;
+      }
+      .plan ul {
+        list-style: none;
+        padding: 0;
+        margin: 10px 0 14px;
+      }
+      .plan li {
+        padding: 7px 0 7px 26px;
+        position: relative;
+        border-top: 1px solid #e6eee4;
+      }
+      .plan li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 11px;
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: #c6f54a;
+      }
+      .plan li::after {
+        content: "";
+        position: absolute;
+        left: 4px;
+        top: 15px;
+        width: 5px;
+        height: 3px;
+        border-left: 2px solid #122006;
+        border-bottom: 2px solid #122006;
+        transform: rotate(-45deg);
+      }
+      .timer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+        background: #102018;
+        color: #fff;
+        border-radius: 14px;
+        padding: 10px 12px;
+        margin-bottom: 12px;
+      }
+      .timer b {
+        color: #c6f54a;
+        font-variant-numeric: tabular-nums;
+        font-size: 1.15rem;
+      }
+      .quote p {
+        font-size: 1rem;
+      }
+      .who {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        margin-top: 10px;
+      }
+      .avatar {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        background: #e9f8c8;
+        color: #2d6204;
+        display: grid;
+        place-items: center;
+        font-weight: 800;
+        flex: none;
+      }
+      .stars {
+        color: #e2a400;
+        letter-spacing: 2px;
+        font-size: 14px;
+      }
+      .guarantee {
+        background: #102018;
+        color: #f4f7fb;
+      }
+      .guarantee .muted {
+        color: #c5d2df;
+      }
+      .faq details {
+        background: #fff;
+        border-radius: 14px;
+        padding: 12px 14px;
+        margin-top: 8px;
+      }
+      .faq summary {
+        font-weight: 700;
+        cursor: pointer;
+        list-style: none;
+      }
+      .faq summary::-webkit-details-marker {
+        display: none;
+      }
+      .faq summary {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        align-items: center;
+      }
+      .faq summary::after {
+        content: "+";
+        font-weight: 500;
+        color: #3f7a08;
+      }
+      .faq details[open] summary::after {
+        content: "–";
+      }
+      .faq details p {
+        color: #3d4a40;
+        margin-top: 8px;
+      }
+      .foot {
+        margin-top: 28px;
+        color: #5c6b60;
+        font-size: 0.85rem;
+        text-align: center;
+      }
+      .foot a {
+        color: #2d6204;
+      }
+      .bar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 20;
+        background: rgba(7, 17, 28, 0.94);
+        padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+        box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.18);
+      }
+      .bar .btn {
+        max-width: 480px;
+        margin: 0 auto;
+      }
+      #toast {
+        position: fixed;
+        left: 16px;
+        right: 16px;
+        bottom: calc(92px + env(safe-area-inset-bottom));
+        z-index: 30;
+        background: #fff;
+        color: #142018;
+        border-radius: 14px;
+        padding: 12px 14px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        display: none;
+        max-width: 480px;
+        margin: 0 auto;
+      }
+      #toast.show {
+        display: block;
+      }
+      .rise {
+        animation: rise 0.28s ease;
+      }
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(8px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <p id="live" class="sr" aria-live="polite"></p>
+
+    <section
+      id="screen-start"
+      class="screen screen-app is-on"
+      aria-hidden="false"
+    >
+      <div class="wrap">
+        <div class="brand"><i></i> Séances Terrain</div>
+        <p class="pill" style="margin-top: 14px">
+          500 séances · une page chacune
+        </p>
+        <h1>Arrêtez de chercher l'exercice <em>le dimanche soir.</em></h1>
+      </div>
+      <div class="stage">
+        <div class="marquee">
+          <div class="marquee-track">
+            <div class="reel">
+              <figure class="shot">
+                <img
+                  src="img/carre.webp"
+                  width="820"
+                  height="612"
+                  alt="Exercice en carré, avec les déplacements déjà tracés"
+                  fetchpriority="high"
+                /><b>Carré de conduite</b>
+              </figure>
+              <figure class="shot">
+                <img
+                  src="img/finition.webp"
+                  width="820"
+                  height="612"
+                  alt="Atelier de finition face au but, avec le trajet du joueur"
+                /><b>Finition en course</b>
+              </figure>
+              <figure class="shot">
+                <img
+                  src="img/telephone.webp"
+                  width="800"
+                  height="450"
+                  alt="Entraîneur qui consulte les schémas de séance sur une tablette, au bord du terrain"
+                /><b>La séance au bord du terrain</b>
+              </figure>
+              <figure class="shot">
+                <img
+                  src="img/triangle.webp"
+                  width="820"
+                  height="612"
+                  alt="Triangle de passes entre jeunes joueurs, plots et sens du jeu indiqués"
+                /><b>Triangle de passes</b>
+              </figure>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <figure class="shot">
+                <img
+                  src="img/carre.webp"
+                  width="820"
+                  height="612"
+                  alt=""
+                  loading="lazy"
+                /><b>Carré de conduite</b>
+              </figure>
+              <figure class="shot">
+                <img
+                  src="img/finition.webp"
+                  width="820"
+                  height="612"
+                  alt=""
+                  loading="lazy"
+                /><b>Finition en course</b>
+              </figure>
+              <figure class="shot">
+                <img
+                  src="img/telephone.webp"
+                  width="800"
+                  height="450"
+                  alt=""
+                  loading="lazy"
+                /><b>La séance au bord du terrain</b>
+              </figure>
+              <figure class="shot">
+                <img
+                  src="img/triangle.webp"
+                  width="820"
+                  height="612"
+                  alt=""
+                  loading="lazy"
+                /><b>Triangle de passes</b>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <div class="marquee marquee-back">
+          <div class="marquee-track">
+            <div class="reel">
+              <figure class="shot">
+                <img
+                  src="img/triangle.webp"
+                  width="820"
+                  height="612"
+                  alt=""
+                  loading="lazy"
+                /><b>Triangle de passes</b>
+              </figure>
+              <figure class="shot">
+                <img
+                  src="img/telephone.webp"
+                  width="800"
+                  height="450"
+                  alt=""
+                  loading="lazy"
+                /><b>La séance au bord du terrain</b>
+              </figure>
+              <figure class="shot">
+                <img
+                  src="img/carre.webp"
+                  width="820"
+                  height="612"
+                  alt=""
+                  loading="lazy"
+                /><b>Carré de conduite</b>
+              </figure>
+              <figure class="shot">
+                <img
+                  src="img/finition.webp"
+                  width="820"
+                  height="612"
+                  alt=""
+                  loading="lazy"
+                /><b>Finition en course</b>
+              </figure>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <figure class="shot">
+                <img
+                  src="img/triangle.webp"
+                  width="820"
+                  height="612"
+                  alt=""
+                  loading="lazy"
+                /><b>Triangle de passes</b>
+              </figure>
+              <figure class="shot">
+                <img
+                  src="img/telephone.webp"
+                  width="800"
+                  height="450"
+                  alt=""
+                  loading="lazy"
+                /><b>La séance au bord du terrain</b>
+              </figure>
+              <figure class="shot">
+                <img
+                  src="img/carre.webp"
+                  width="820"
+                  height="612"
+                  alt=""
+                  loading="lazy"
+                /><b>Carré de conduite</b>
+              </figure>
+              <figure class="shot">
+                <img
+                  src="img/finition.webp"
+                  width="820"
+                  height="612"
+                  alt=""
+                  loading="lazy"
+                /><b>Finition en course</b>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wrap">
+        <p class="lead" style="margin-top: 20px">
+          Dites votre catégorie. On sort les séances qui collent à votre
+          groupe&nbsp;: schéma, durée, consignes. Vous ouvrez la page et vous
+          allez au terrain.
+        </p>
+        <div style="margin-top: 16px">
+          <button type="button" class="btn" id="start-btn">
+            Voir les séances de ma catégorie
+          </button>
+          <p class="micro">
+            Cinq réponses · environ 60 secondes · sans inscription
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-quiz" class="screen screen-app" aria-hidden="true">
+      <div class="wrap">
+        <div class="row">
+          <button type="button" class="back js-back">← Retour</button>
+          <span class="pts" id="pts">0 pts</span>
+        </div>
+        <div class="track" id="track" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p class="kicker" id="q-index"></p>
+        <div id="q-body">
+          <h2 id="q-title"></h2>
+          <div class="opts" id="q-options"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-result" class="screen screen-app" aria-hidden="true">
+      <div class="wrap">
+        <div class="row">
+          <button type="button" class="back js-back">← Modifier</button>
+          <span class="pts" id="pts-result">0 pts</span>
+        </div>
+        <div class="card center" style="margin-top: 12px">
+          <p class="kicker" id="result-kicker">Niveau débloqué</p>
+          <h2 id="level"></h2>
+          <div class="gauge-wrap">
+            <svg class="gauge" viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="ring-bg" cx="60" cy="60" r="52"></circle>
+              <circle id="ring" class="ring" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <div class="gauge-num">
+              <strong id="score-num">0</strong><span>indice / 100</span>
+            </div>
+          </div>
+          <p class="chip" id="result-chip"></p>
+        </div>
+        <p class="lead" id="result-text" style="margin-top: 14px"></p>
+        <ul class="checks" id="result-points"></ul>
+        <button type="button" class="btn" id="to-video">
+          Voir la vidéo de mon plan
+        </button>
+        <p class="micro" id="result-micro">
+          La vidéo est courte et faite pour votre catégorie.
+        </p>
+      </div>
+    </section>
+
+    <section id="screen-offer" class="screen" aria-hidden="true">
+      <div class="datebar">
+        Offre du jour · <span class="js-today">aujourd'hui</span>
+      </div>
+      <div class="offer-dark">
+        <div class="wrap">
+          <div class="row">
+            <div class="brand"><i></i> Séances Terrain</div>
+            <span class="pts"><span class="js-timer">15:00</span></span>
+          </div>
+          <p class="kicker" id="vsl-kicker">Diagnostic terminé</p>
+          <h1 id="vsl-title">Votre plan de séances</h1>
+          <p class="lead" id="vsl-sub"></p>
+          <div class="player-slot" id="player-mount"></div>
+          <p class="sound">
+            Activez le son. La vidéo montre les séances, page après page.
+          </p>
+          <ul class="checks">
+            <li>500 séances classées par catégorie et par thème</li>
+            <li>Une page : objectif, durée, schéma, consignes</li>
+            <li>Sur le téléphone ou imprimée, au bord du terrain</li>
+          </ul>
+        </div>
+      </div>
+      <div class="offer-light">
+        <div class="wrap">
+          <div class="block">
+            <p class="tag">Aperçu</p>
+            <h2 style="margin-top: 8px">
+              Chaque séance tient sur <em>une page.</em>
+            </h2>
+            <p class="light-lead" style="margin: 8px 0 12px">
+              Glissez pour voir trois exemples. Le classeur complet en contient
+              500, du même format.
+            </p>
+          </div>
+        </div>
+        <div class="sheets" style="width: min(480px, 100%); margin: 0 auto">
+          <article class="sheet">
+            <div class="sheet-top"><span>Séance 051</span><span>U8</span></div>
+            <h3>Le carré de conduite</h3>
+            <p class="meta">15 min · 8 joueurs · 15×15 m</p>
+            <div class="pitch" aria-hidden="true">
+              <span class="dot" style="left: 18%; top: 30%"></span>
+              <span class="dot" style="left: 42%; top: 28%"></span>
+              <span class="dot b" style="left: 62%; top: 55%"></span>
+              <span class="dot b" style="left: 30%; top: 62%"></span>
+              <span class="ball" style="left: 48%; top: 46%"></span>
+            </div>
+            <p class="meta">
+              Objectif : conduire tête levée et changer de direction.
+            </p>
+          </article>
+          <article class="sheet">
+            <div class="sheet-top"><span>Séance 214</span><span>U13</span></div>
+            <h3>4 contre 4 + 3 appuis</h3>
+            <p class="meta">20 min · 12 joueurs · 30×20 m</p>
+            <div class="pitch" aria-hidden="true">
+              <span class="dot" style="left: 22%; top: 24%"></span>
+              <span class="dot" style="left: 38%; top: 60%"></span>
+              <span class="dot" style="left: 55%; top: 30%"></span>
+              <span class="dot b" style="left: 68%; top: 58%"></span>
+              <span class="ball" style="left: 46%; top: 42%"></span>
+            </div>
+            <p class="meta">
+              Objectif : conserver sous pression, sortir en trois passes.
+            </p>
+          </article>
+          <article class="sheet">
+            <div class="sheet-top"><span>Séance 187</span><span>U17</span></div>
+            <h3>Finition en course</h3>
+            <p class="meta">18 min · 10 joueurs · 20×30 m</p>
+            <div class="pitch" aria-hidden="true">
+              <span class="dot" style="left: 20%; top: 50%"></span>
+              <span class="dot" style="left: 40%; top: 32%"></span>
+              <span class="dot b" style="left: 58%; top: 48%"></span>
+              <span class="ball" style="left: 70%; top: 40%"></span>
+            </div>
+            <p class="meta">
+              Objectif : enchaîner appel de balle et frappe sans contrôle long.
+            </p>
+          </article>
+        </div>
+        <p class="hint">
+          1 / 3 · glissez. Le classeur couvre aussi les seniors et le jeu à 11.
+        </p>
+
+        <div class="wrap">
+          <div class="block">
+            <p class="tag">Pourquoi ça change la semaine</p>
+            <div class="grid" style="margin-top: 12px">
+              <article class="why">
+                <h3>Vous arrêtez de chercher le dimanche soir</h3>
+                <p class="muted">
+                  Le thème est déjà choisi, minuté et dessiné.
+                </p>
+              </article>
+              <article class="why">
+                <h3>Les joueurs sentent que c'est cadré</h3>
+                <p class="muted">
+                  Même échauffement, même fil, du début jusqu'au jeu.
+                </p>
+              </article>
+              <article class="why">
+                <h3>Vous gardez une ligne sur la saison</h3>
+                <p class="muted">
+                  Les séances se suivent, catégorie par catégorie.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="block">
+            <p class="tag">Avec la formule complète</p>
+            <h2 style="margin: 8px 0 12px">3 bonus <em>offerts.</em></h2>
+            <div class="grid">
+              <article class="bonus">
+                <span class="tag">Offert · valeur 49&nbsp;€</span>
+                <h3>100 exercices de vitesse</h3>
+                <p class="muted">
+                  Explosivité, appuis et changements de direction, dans des
+                  situations de football.
+                </p>
+              </article>
+              <article class="bonus">
+                <span class="tag">Offert · valeur 39&nbsp;€</span>
+                <h3>50 exercices physiques avec ballon</h3>
+                <p class="muted">
+                  La condition physique sans envoyer les joueurs faire des tours
+                  de terrain à vide.
+                </p>
+              </article>
+              <article class="bonus">
+                <span class="tag">Offert · valeur 29&nbsp;€</span>
+                <h3>30 plannings de semaine</h3>
+                <p class="muted">
+                  La semaine déjà organisée, pour ne plus reconstruire le
+                  planning le lundi.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="block" id="tarifs">
+            <p class="tag">Votre tarif</p>
+            <h2 style="margin: 8px 0 12px">
+              Choisissez votre <em>formule.</em>
+            </h2>
+            <div class="timer">
+              <span>Prix réservé pendant</span><b class="js-timer">15:00</b>
+            </div>
+            <article class="plan">
+              <p class="tag">Formule simple</p>
+              <p>
+                <span class="old" data-anchor="simple"></span>
+                <span data-off="simple"></span>
+              </p>
+              <p class="price" data-price="simple"></p>
+              <p class="muted">Paiement unique. Pas d'abonnement.</p>
+              <ul>
+                <li>500 séances d'entraînement</li>
+                <li>Classées par catégorie et par thème</li>
+                <li>PDF à imprimer ou à ouvrir sur le téléphone</li>
+                <li>Accès juste après le paiement</li>
+                <li>Mises à jour incluses</li>
+              </ul>
+              <a class="btn dark" data-buy="simple" href="#"
+                >Je prends la formule simple</a
+              >
+            </article>
+            <article class="plan plan-best" style="margin-top: 18px">
+              <span class="ribbon">Le plus complet</span>
+              <p class="tag">Formule complète</p>
+              <p>
+                <span class="old" data-anchor="complet"></span>
+                <span data-off="complet"></span>
+              </p>
+              <p class="price" data-price="complet"></p>
+              <p class="muted">Paiement unique. 117&nbsp;€ de bonus inclus.</p>
+              <ul>
+                <li>Tout ce qui est dans la formule simple</li>
+                <li>100 exercices de vitesse</li>
+                <li>50 exercices physiques avec ballon</li>
+                <li>30 plannings de semaine</li>
+                <li>Consignes pas à pas sur chaque séance</li>
+                <li>Réponse par e-mail en priorité</li>
+              </ul>
+              <a class="btn" data-buy="complet" href="#"
+                >Je prends la formule complète</a
+              >
+            </article>
+            <p class="micro" style="color: #5c6b60">
+              Paiement chiffré · en euros · accès immédiat après validation.
+            </p>
+          </div>
+
+          <div class="block">
+            <p class="tag">Retours d'entraîneurs</p>
+            <h2 style="margin: 8px 0 12px">
+              Ce que ça change <em>concrètement.</em>
+            </h2>
+            <div class="grid">
+              <figure class="quote">
+                <p class="stars" aria-label="5 sur 5">★★★★★</p>
+                <p>
+                  « Je prépare la séance dans le vestiaire, sur le téléphone.
+                  Les joueurs sentent tout de suite que c'est cadré. »
+                </p>
+                <div class="who">
+                  <span class="avatar">KB</span>
+                  <figcaption>
+                    <strong>Karim B.</strong><br /><span class="muted"
+                      >Entraîneur U11</span
+                    >
+                  </figcaption>
+                </div>
+              </figure>
+              <figure class="quote">
+                <p class="stars" aria-label="5 sur 5">★★★★★</p>
+                <p>
+                  « Avant, je passais la soirée sur les vidéos. Maintenant je
+                  choisis le thème, j'ouvre la page, j'y vais. »
+                </p>
+                <div class="who">
+                  <span class="avatar">SL</span>
+                  <figcaption>
+                    <strong>Sophie L.</strong><br /><span class="muted"
+                      >Éducatrice U9</span
+                    >
+                  </figcaption>
+                </div>
+              </figure>
+              <figure class="quote">
+                <p class="stars" aria-label="5 sur 5">★★★★★</p>
+                <p>
+                  « On a mis le club sur la même base. Celui qui remplace le
+                  samedi s'y retrouve. »
+                </p>
+                <div class="who">
+                  <span class="avatar">NP</span>
+                  <figcaption>
+                    <strong>Nicolas P.</strong><br /><span class="muted"
+                      >Responsable technique</span
+                    >
+                  </figcaption>
+                </div>
+              </figure>
+            </div>
+          </div>
+
+          <div class="block">
+            <article class="guarantee">
+              <p class="tag">Sans risque</p>
+              <h2 style="margin: 8px 0">Garantie de 7 jours</h2>
+              <p class="muted">
+                Vous testez les séances. Si le dossier ne vous sert pas, vous
+                écrivez et vous êtes remboursé. Le prix vous revient, le
+                classeur n'a rien à vous coûter si vous ne le gardez pas.
+              </p>
+            </article>
+          </div>
+
+          <div class="block faq">
+            <h2>Questions <em>fréquentes</em></h2>
+            <details>
+              <summary>Comment je reçois les séances ?</summary>
+              <p>
+                Dès que le paiement est validé, vous recevez un e-mail avec le
+                lien. Tout est en PDF, lisible sur le téléphone, la tablette ou
+                l'ordinateur, y compris au bord du terrain.
+              </p>
+            </details>
+            <details>
+              <summary>Pour quelles catégories ?</summary>
+              <p>
+                Des débutants U6 jusqu'aux seniors. Jeu à 8 et jeu à 11. Chaque
+                séance indique la catégorie, le nombre de joueurs, l'espace et
+                le matériel de plots.
+              </p>
+            </details>
+            <details>
+              <summary>Je peux imprimer ?</summary>
+              <p>
+                Oui. Chaque séance tient sur une page A4, prête à imprimer. Vous
+                pouvez aussi la garder ouverte sur le téléphone.
+              </p>
+            </details>
+            <details>
+              <summary>Je n'ai pas de diplôme. C'est pour moi ?</summary>
+              <p>
+                Oui. Chaque page dit quoi mettre en place, comment lancer le jeu
+                et quoi corriger. Vous n'avez pas besoin d'un brevet pour vous
+                en servir.
+              </p>
+            </details>
+            <details>
+              <summary>C'est un abonnement ?</summary>
+              <p>
+                Non. Vous payez une fois, en euros. Les séances restent à vous,
+                avec les mises à jour incluses dans la formule choisie.
+              </p>
+            </details>
+            <details>
+              <summary>Et si ça ne me convient pas ?</summary>
+              <p>
+                Vous avez 7 jours. Vous écrivez à l'adresse du e-mail de
+                livraison et le remboursement est lancé.
+              </p>
+            </details>
+          </div>
+
+          <div class="block">
+            <h2>
+              Votre catégorie est notée. <em>La suite se passe au terrain.</em>
+            </h2>
+            <p class="light-lead" style="margin: 8px 0 14px">
+              La formule complète reprend les 500 séances et les trois bonus. Un
+              seul paiement.
+            </p>
+            <a class="btn" data-buy="complet" href="#"
+              >Accéder aux séances — <span data-price="complet"></span
+            ></a>
+            <p class="micro" style="color: #5c6b60">
+              Garantie 7 jours · paiement unique · PDF immédiat
+            </p>
+          </div>
+
+          <footer class="foot">
+            <p>© 2026 Séances Terrain</p>
+            <p style="margin-top: 6px">
+              <a href="mentions-legales.html">Mentions légales</a> ·
+              <a href="confidentialite.html">Confidentialité</a>
+            </p>
+            <p style="margin-top: 6px">
+              <a data-email href="mailto:contact@votredomaine.fr"
+                >contact@votredomaine.fr</a
+              >
+            </p>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+    <div id="bar" class="bar" hidden>
+      <button type="button" class="btn" id="bar-btn">
+        Voir les formules et le prix
+      </button>
+    </div>
+    <div id="toast" role="status"></div>
+
+    <script>
+      /* CONFIGURATION — troque só estes campos
+   checkoutSimple / checkoutComplet : links Hotmart (ou outro checkout) em EUR
+   email : e-mail de contato
+   preços em euros, formato francês
+*/
+      const SITE = {
+        email: "contact@votredomaine.fr",
+        checkoutSimple: "https://pay.hotmart.com/REMPLACEZ_SIMPLE",
+        checkoutComplet: "https://pay.hotmart.com/REMPLACEZ_COMPLET",
+        prixSimple: "14,90\u00a0€",
+        ancreSimple: "49,90\u00a0€",
+        offSimple: "−70 %",
+        prixComplet: "37,90\u00a0€",
+        ancreComplet: "97,90\u00a0€",
+        offComplet: "−61 %",
+      };
+
+      const I = (paths) =>
+        '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' +
+        paths +
+        "</svg>";
+      const ICON = {
+        users: I(
+          '<path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="3"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+        ),
+        clock: I('<circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/>'),
+        bolt: I('<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/>'),
+        phone: I(
+          '<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
+        ),
+        flag: I('<path d="M4 21V4"/><path d="M4 4h11l-1.5 4L15 12H4"/>'),
+      };
+
+      const QUESTIONS = [
+        {
+          id: "cat",
+          title: "Quelle catégorie entraînez-vous ?",
+          options: [
+            [ICON.users, "U6 – U9 · débutants"],
+            [ICON.users, "U10 – U13"],
+            [ICON.users, "U14 – U18"],
+            [ICON.users, "Seniors"],
+            [ICON.users, "Plusieurs catégories"],
+          ],
+        },
+        {
+          id: "temps",
+          title: "Combien de temps vous faut-il pour préparer une séance ?",
+          options: [
+            [ICON.bolt, "Moins de 15 minutes"],
+            [ICON.clock, "Entre 15 et 45 minutes"],
+            [ICON.clock, "Plus d'une heure"],
+            [ICON.bolt, "J'improvise le jour même"],
+          ],
+        },
+        {
+          id: "blocage",
+          title: "Qu'est-ce qui vous freine le plus aujourd'hui ?",
+          options: [
+            [ICON.flag, "Je manque d'idées"],
+            [ICON.flag, "Mes séances partent dans tous les sens"],
+            [ICON.users, "Les joueurs décrochent"],
+            [ICON.flag, "Je ne vois pas de vraie progression"],
+            [ICON.users, "Je dois aligner plusieurs éducateurs"],
+          ],
+        },
+        {
+          id: "usage",
+          title: "Le jour de l'entraînement, vous arrivez avec quoi ?",
+          options: [
+            [ICON.phone, "Le téléphone, séance ouverte"],
+            [ICON.flag, "Des feuilles imprimées"],
+            [ICON.phone, "Une vidéo vue la veille"],
+            [ICON.bolt, "Rien d'écrit, je m'adapte"],
+          ],
+        },
+        {
+          id: "but",
+          title: "Cette saison, vous voulez surtout…",
+          options: [
+            [ICON.clock, "Gagner du temps chaque semaine"],
+            [ICON.flag, "Faire progresser les joueurs"],
+            [ICON.bolt, "Des séances plus vivantes"],
+            [ICON.users, "Une méthode claire pour le club"],
+          ],
+        },
+      ];
+
+      const CATS = [
+        { short: "U6\u2011U9", phrase: "les U6\u2011U9" },
+        { short: "U10\u2011U13", phrase: "les U10\u2011U13" },
+        { short: "U14\u2011U18", phrase: "les U14\u2011U18" },
+        { short: "Seniors", phrase: "les seniors" },
+        { short: "Multi-catégories", phrase: "vos différentes catégories" },
+      ];
+      const PAINS = [
+        "Vous n'aurez plus à chercher un exercice nouveau la veille au soir.",
+        "Chaque séance suit le même cadre : objectif, durée, schéma, consignes.",
+        "Les situations changent assez souvent pour que le groupe reste dedans.",
+        "Les thèmes s'enchaînent, pour que le progrès se voie sur le terrain.",
+        "Chaque éducateur du club peut ouvrir la même base, catégorie par catégorie.",
+      ];
+      const USAGES = [
+        "Vous gardez votre réflexe : la séance s'ouvre sur le téléphone, au bord du terrain.",
+        "Chaque séance tient sur une page A4, prête à imprimer.",
+        "Vous remplacez la recherche de vidéos par une séance déjà découpée.",
+        "Même les soirs sans préparation, vous avez une page claire dans la poche.",
+      ];
+      const GOALS = [
+        "Votre priorité — gagner du temps — est le cœur du classeur.",
+        "Votre priorité — la progression — guide l'ordre des thèmes.",
+        "Votre priorité — des séances vivantes — correspond aux jeux et aux duels du dossier.",
+        "Votre priorité — une méthode de club — correspond au classement par catégorie.",
+      ];
+
+      let state = { step: "start", q: 0, answers: {}, lock: false };
+      let scoreRun = 0;
+      let barArmed = false;
+      let timerOn = false;
+      let seenPrice = false;
+      let deadline = 0;
+
+      const $ = (sel) => document.querySelector(sel);
+
+      function persist() {
+        try {
+          sessionStorage.setItem(
+            "st",
+            JSON.stringify({ q: state.q, answers: state.answers }),
+          );
+        } catch (e) {}
+      }
+      function restore() {
+        try {
+          const raw = sessionStorage.getItem("st");
+          if (!raw) return;
+          const data = JSON.parse(raw);
+          state.q = data.q || 0;
+          state.answers = data.answers || {};
+        } catch (e) {}
+      }
+      function totalPts() {
+        return Object.keys(state.answers).length * 20;
+      }
+      function currentAnswers() {
+        const a = state.answers;
+        return {
+          cat: Number.isInteger(a.cat) ? a.cat : 1,
+          temps: Number.isInteger(a.temps) ? a.temps : 1,
+          blocage: Number.isInteger(a.blocage) ? a.blocage : 0,
+          usage: Number.isInteger(a.usage) ? a.usage : 2,
+          but: Number.isInteger(a.but) ? a.but : 0,
+        };
+      }
+      function computeScore(a) {
+        const time = [84, 60, 36, 22][a.temps];
+        const usage = [78, 66, 30, 34][a.usage];
+        return Math.max(18, Math.min(92, Math.round(time * 0.6 + usage * 0.4)));
+      }
+      const READ_TITLES = [
+        "Les idées manquent pour votre catégorie.",
+        "La séance part dans tous les sens.",
+        "Les joueurs décrochent avant la fin.",
+        "La progression ne se voit pas encore.",
+        "Le club n'a pas encore une seule trame.",
+      ];
+      const READ_OPEN = [
+        "le dimanche soir se termine souvent sans exercice nouveau.",
+        "l'échauffement, le jeu et la finition ne se suivent pas.",
+        "l'attention tombe dès que l'exercice dure.",
+        "les séances s'enchaînent sans que le progrès se voie.",
+        "chaque éducateur prépare encore dans son coin.",
+      ];
+      const READ_TIME = [
+        " Vous préparez déjà vite : il vous manque surtout de quoi varier.",
+        " Vous y passez encore un bon moment. Ce temps doit servir à corriger, pas à chercher.",
+        " Vous y passez plus d'une heure, et ça ne se voit pas dans les pieds des joueurs.",
+        " Vous improvisez le jour même. Le groupe le sent dès le premier exercice.",
+      ];
+      const READ_PAIN = [
+        "Vous prenez la séance dans la catégorie, au lieu de chercher un exercice.",
+        "La page impose l'ordre : objectif, durée, schéma, puis les consignes.",
+        "Le jeu change assez souvent pour garder les joueurs jusqu'au bout.",
+        "Les thèmes se suivent, pour que le progrès se voie d'une séance à l'autre.",
+        "Chaque éducateur ouvre la même base, pour la même catégorie.",
+      ];
+      const READ_USAGE = [
+        "La séance s'ouvre sur le téléphone, au bord du terrain.",
+        "Vous imprimez une page et vous partez avec.",
+        "Vous remplacez la vidéo de la veille par une séance déjà écrite.",
+        "Même sans rien préparer, la page est dans la poche.",
+      ];
+      const READ_GOAL = [
+        "Vous récupérez du temps chaque semaine, pas seulement ce soir.",
+        "L'ordre des thèmes pousse la progression, pas le hasard du soir.",
+        "Les duels et les jeux tiennent le groupe éveillé.",
+        "Tout le club suit enfin la même ligne.",
+      ];
+      function buildReading(a) {
+        const cat = CATS[a.cat].phrase;
+        const level = levelFor(computeScore(a));
+        return {
+          kicker: "Niveau débloqué · " + level.name,
+          title: READ_TITLES[a.blocage],
+          text:
+            "Pour " +
+            cat +
+            ", " +
+            READ_OPEN[a.blocage] +
+            READ_TIME[a.temps],
+          points: [READ_PAIN[a.blocage], READ_USAGE[a.usage], READ_GOAL[a.but]],
+          cta: "Voir les séances " + CATS[a.cat].short,
+          micro: "Une courte vidéo, faite pour " + cat + ".",
+        };
+      }
+      function levelFor(score) {
+        if (score < 46) {
+          return {
+            name: "Potentiel immédiat",
+            text: "Vous avancez encore beaucoup à l'instinct. Certains soirs ça passe. D'autres, le groupe sent que la séance n'est pas écrite. Une trame déjà prête change la semaine prochaine.",
+          };
+        }
+        if (score < 70) {
+          return {
+            name: "Titulaire méthodique",
+            text: "Vous préparez déjà, mais ça vous coûte du temps, ou la séance part dans plusieurs directions. Le gain, c'est d'arriver avec un objectif, un schéma et des consignes.",
+          };
+        }
+        return {
+          name: "Capitaine organisé",
+          text: "Vous avez déjà de bonnes habitudes. Il vous manque surtout une réserve claire pour varier les thèmes sans casser la ligne de la saison.",
+        };
+      }
+      function activate(id) {
+        document.querySelectorAll(".screen").forEach((screen) => {
+          const on = screen.id === id;
+          screen.classList.toggle("is-on", on);
+          screen.setAttribute("aria-hidden", on ? "false" : "true");
+        });
+        window.scrollTo(0, 0);
+      }
+      function hideBar() {
+        $("#bar").hidden = true;
+      }
+      function toast(message) {
+        const el = $("#toast");
+        el.textContent = message;
+        el.classList.add("show");
+        setTimeout(() => el.classList.remove("show"), 4200);
+      }
+      function preconnect() {
+        if (document.querySelector('link[data-vt="1"]')) return;
+        const link = document.createElement("link");
+        link.rel = "preconnect";
+        link.href = "https://scripts.converteai.net";
+        link.crossOrigin = "anonymous";
+        link.dataset.vt = "1";
+        document.head.appendChild(link);
+      }
+      function mountPlayer() {
+        const mount = $("#player-mount");
+        if (mount.dataset.ready) return;
+        mount.dataset.ready = "1";
+        mount.innerHTML =
+          '<vturb-smartplayer id="vid-6b0d7e1a50d4b094baeb6328" style="display:block;margin:0 auto;width:100%;max-width:400px"><div class="vturb-player-placeholder" style="position:relative;width:100%;padding:178.21782178217822% 0 0;z-index:0;background-color:#000"></div></vturb-smartplayer>';
+        const script = document.createElement("script");
+        script.src =
+          "https://scripts.converteai.net/dc48fe73-939d-4d32-bf2c-75ca9dd217e2/players/6b0d7e1a50d4b094baeb6328/v4/player.js";
+        script.async = true;
+        document.head.appendChild(script);
+      }
+      function fillPrices() {
+        document.querySelectorAll("[data-price]").forEach((el) => {
+          el.textContent =
+            el.dataset.price === "simple" ? SITE.prixSimple : SITE.prixComplet;
+        });
+        document.querySelectorAll("[data-anchor]").forEach((el) => {
+          el.textContent =
+            el.dataset.anchor === "simple"
+              ? SITE.ancreSimple
+              : SITE.ancreComplet;
+        });
+        document.querySelectorAll("[data-off]").forEach((el) => {
+          el.textContent =
+            el.dataset.off === "simple" ? SITE.offSimple : SITE.offComplet;
+        });
+        document.querySelectorAll("[data-email]").forEach((el) => {
+          el.textContent = SITE.email;
+          el.href = "mailto:" + SITE.email;
+        });
+        document.querySelectorAll("[data-buy]").forEach((el) => {
+          const url =
+            el.dataset.buy === "simple"
+              ? SITE.checkoutSimple
+              : SITE.checkoutComplet;
+          if (url) el.setAttribute("href", url);
+        });
+      }
+      function buy(which, event) {
+        if (event) event.preventDefault();
+        const url =
+          which === "simple" ? SITE.checkoutSimple : SITE.checkoutComplet;
+        if (!url || url.indexOf("REMPLACEZ") !== -1) {
+          toast(
+            "Ajoutez votre lien de paiement dans SITE, en haut du script de index.html.",
+          );
+          return;
+        }
+        let target;
+        try {
+          target = new URL(url);
+        } catch (e) {
+          toast("Le lien de paiement n'est pas valide.");
+          return;
+        }
+        const incoming = new URLSearchParams(location.search);
+        incoming.forEach((value, key) => {
+          if (!target.searchParams.has(key))
+            target.searchParams.set(key, value);
+        });
+        location.assign(target.toString());
+      }
+      function ensureDeadline() {
+        const key = "st-deadline";
+        let stored = 0;
+        try {
+          stored = Number(sessionStorage.getItem(key) || 0);
+        } catch (e) {}
+        if (!stored || stored < Date.now() - 1000) {
+          stored = Date.now() + 15 * 60 * 1000;
+          try {
+            sessionStorage.setItem(key, String(stored));
+          } catch (e) {}
+        }
+        deadline = stored;
+      }
+      function paintTimer() {
+        const left = deadline - Date.now();
+        const label = left <= 0 ? "Ouverte" : formatLeft(left);
+        document.querySelectorAll(".js-timer").forEach((el) => {
+          el.textContent = label;
+        });
+        const note = document.querySelector(".timer span");
+        if (note)
+          note.textContent =
+            left <= 0
+              ? "Offre toujours ouverte aujourd'hui"
+              : "Prix réservé pendant";
+      }
+      function formatLeft(ms) {
+        const total = Math.max(0, Math.ceil(ms / 1000));
+        const m = Math.floor(total / 60);
+        const s = total % 60;
+        return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+      }
+      function startTimer() {
+        ensureDeadline();
+        paintTimer();
+        if (timerOn) return;
+        timerOn = true;
+        setInterval(paintTimer, 1000);
+      }
+      function setToday() {
+        const label = new Intl.DateTimeFormat("fr-FR", {
+          weekday: "long",
+          day: "numeric",
+          month: "long",
+          timeZone: "Europe/Paris",
+        }).format(new Date());
+        document.querySelectorAll(".js-today").forEach((el) => {
+          el.textContent = label;
+        });
+      }
+      function showStart() {
+        state.step = "start";
+        document.body.classList.remove("mode-offer");
+        hideBar();
+        activate("screen-start");
+      }
+      function showQuiz() {
+        state.step = "quiz";
+        document.body.classList.remove("mode-offer");
+        hideBar();
+        activate("screen-quiz");
+        const question = QUESTIONS[state.q];
+        $("#q-index").textContent =
+          "Question " + (state.q + 1) + " sur " + QUESTIONS.length;
+        $("#q-title").textContent = question.title;
+        $("#pts").textContent = totalPts() + " pts";
+        $("#track")
+          .querySelectorAll("span")
+          .forEach((el, index) => {
+            el.classList.toggle("done", index < state.q);
+            el.classList.toggle("now", index === state.q);
+          });
+        $("#q-options").innerHTML = question.options
+          .map(
+            (option, index) =>
+              '<button type="button" class="opt" data-i="' +
+              index +
+              '"><span class="opt-ico">' +
+              option[0] +
+              "</span><span>" +
+              option[1] +
+              "</span></button>",
+          )
+          .join("");
+        const body = $("#q-body");
+        body.classList.remove("rise");
+        void body.offsetWidth;
+        body.classList.add("rise");
+        $("#live").textContent =
+          "Question " + (state.q + 1) + " sur 5. " + question.title;
+        state.lock = false;
+        if (state.q === QUESTIONS.length - 1) preconnect();
+      }
+      function showResult() {
+        state.step = "result";
+        document.body.classList.remove("mode-offer");
+        hideBar();
+        activate("screen-result");
+        preconnect();
+        const a = currentAnswers();
+        const score = computeScore(a);
+        const reading = buildReading(a);
+        $("#result-kicker").textContent = reading.kicker;
+        $("#level").textContent = reading.title;
+        $("#result-text").textContent = reading.text;
+        $("#result-chip").textContent = "Catégorie\u00a0: " + CATS[a.cat].short;
+        $("#pts-result").textContent = totalPts() + " pts";
+        $("#to-video").textContent = reading.cta;
+        $("#result-micro").textContent = reading.micro;
+        $("#result-points").innerHTML = reading.points
+          .map((line) => "<li>" + line + "</li>")
+          .join("");
+        animateScore(score);
+        launchConfetti();
+        $("#live").textContent = reading.title + " Indice " + score + " sur 100.";
+      }
+      function animateScore(target) {
+        const run = ++scoreRun;
+        const el = $("#score-num");
+        const ring = $("#ring");
+        const circ = 326.73;
+        const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (reduce) {
+          el.textContent = String(target);
+          ring.style.strokeDashoffset = String(circ * (1 - target / 100));
+          return;
+        }
+        const t0 = performance.now();
+        function frame(now) {
+          if (run !== scoreRun) return;
+          const k = Math.min(1, (now - t0) / 700);
+          const eased = 1 - Math.pow(1 - k, 3);
+          el.textContent = String(Math.round(target * eased));
+          ring.style.strokeDashoffset = String(
+            circ * (1 - (target * eased) / 100),
+          );
+          if (k < 1) requestAnimationFrame(frame);
+        }
+        requestAnimationFrame(frame);
+      }
+      function launchConfetti() {
+        if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        const previous = document.getElementById("confetti");
+        if (previous) previous.remove();
+        const layer = document.createElement("div");
+        layer.id = "confetti";
+        layer.className = "confetti-layer";
+        layer.setAttribute("aria-hidden", "true");
+        const colors = ["#c6f54a", "#ffffff", "#ff5a3c", "#9ad0ff", "#ffe56a"];
+        for (let i = 0; i < 90; i++) {
+          const bit = document.createElement("i");
+          const wide = Math.random() > 0.55;
+          const size = 7 + Math.random() * 9;
+          const dx = Math.round(Math.random() * 140 - 70);
+          const rot = Math.round(360 + Math.random() * 900);
+          const duration = Math.round(2200 + Math.random() * 1400);
+          const delay = Math.round(Math.random() * 1100);
+          bit.className = "conf";
+          bit.style.left = Math.random() * 100 + "%";
+          bit.style.width = size + "px";
+          bit.style.height = (wide ? size * 0.45 : size) + "px";
+          bit.style.background = colors[i % colors.length];
+          bit.style.borderRadius = Math.random() > 0.72 ? "50%" : "2px";
+          layer.appendChild(bit);
+          bit.animate(
+            [
+              { transform: "translate3d(0,-12vh,0) rotate(0deg)" },
+              {
+                transform:
+                  "translate3d(" + dx + "px,112vh,0) rotate(" + rot + "deg)",
+              },
+            ],
+            { duration: duration, delay: delay, easing: "linear", fill: "forwards" },
+          );
+        }
+        document.body.appendChild(layer);
+        setTimeout(() => layer.remove(), 5200);
+      }
+      function showOffer() {
+        state.step = "offer";
+        document.body.classList.add("mode-offer");
+        activate("screen-offer");
+        const a = currentAnswers();
+        const level = levelFor(computeScore(a));
+        let sub = PAINS[a.blocage];
+        if (a.temps === 3)
+          sub += " Vous improvisez souvent : ici, la séance est déjà écrite.";
+        else if (a.temps === 2)
+          sub +=
+            " Vous y passez plus d'une heure : ici, elle est prête en quelques minutes.";
+        sub += " La vidéo montre le dossier, page après page.";
+        $("#vsl-kicker").textContent = "Diagnostic terminé · " + level.name;
+        $("#vsl-title").textContent =
+          "Votre plan pour " + CATS[a.cat].phrase + ".";
+        $("#vsl-sub").textContent = sub;
+        mountPlayer();
+        startTimer();
+        setToday();
+        armBar();
+      }
+      function armBar() {
+        if (barArmed) {
+          $("#bar").hidden = false;
+          return;
+        }
+        barArmed = true;
+        setTimeout(() => {
+          if (state.step === "offer") $("#bar").hidden = false;
+        }, 8000);
+      }
+      function popPts(button) {
+        const rect = button.getBoundingClientRect();
+        const el = document.createElement("span");
+        el.className = "float-pts";
+        el.textContent = "+20 pts";
+        el.style.left = rect.left + rect.width / 2 + "px";
+        el.style.top = rect.top + "px";
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 700);
+      }
+
+      $("#start-btn").addEventListener("click", () => {
+        state.q = 0;
+        history.pushState({ step: "quiz", q: 0 }, "", "#q0");
+        showQuiz();
+      });
+      $("#q-options").addEventListener("click", (event) => {
+        const button = event.target.closest(".opt");
+        if (!button || state.lock) return;
+        state.lock = true;
+        button.classList.add("is-on");
+        const index = Number(button.dataset.i);
+        state.answers[QUESTIONS[state.q].id] = index;
+        persist();
+        popPts(button);
+        $("#pts").textContent = totalPts() + " pts";
+        setTimeout(() => {
+          if (state.q < QUESTIONS.length - 1) {
+            state.q += 1;
+            persist();
+            history.pushState({ step: "quiz", q: state.q }, "", "#q" + state.q);
+            showQuiz();
+          } else {
+            persist();
+            history.pushState({ step: "result" }, "", "#resultat");
+            showResult();
+          }
+        }, 280);
+      });
+      document.querySelectorAll(".js-back").forEach((button) => {
+        button.addEventListener("click", () => history.back());
+      });
+      $("#to-video").addEventListener("click", () => {
+        history.pushState({ step: "offer" }, "", "#offre");
+        showOffer();
+      });
+      document.querySelectorAll("[data-buy]").forEach((link) => {
+        link.addEventListener("click", (event) => buy(link.dataset.buy, event));
+      });
+      $("#bar-btn").addEventListener("click", () => {
+        if (!seenPrice) {
+          $("#tarifs").scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
+        buy("complet");
+      });
+      document.querySelectorAll(".faq details").forEach((item) => {
+        item.addEventListener("toggle", () => {
+          if (!item.open) return;
+          document.querySelectorAll(".faq details").forEach((other) => {
+            if (other !== item) other.open = false;
+          });
+        });
+      });
+      window.addEventListener(
+        "scroll",
+        () => {
+          if (state.step === "offer" && window.scrollY > 480)
+            $("#bar").hidden = false;
+        },
+        { passive: true },
+      );
+      if ("IntersectionObserver" in window) {
+        const prices = $("#tarifs");
+        const observer = new IntersectionObserver(
+          (entries) => {
+            if (entries.some((entry) => entry.isIntersecting)) {
+              seenPrice = true;
+              $("#bar-btn").textContent =
+                "Je prends la formule complète — " + SITE.prixComplet;
+            }
+          },
+          { threshold: 0.35 },
+        );
+        observer.observe(prices);
+      }
+      window.addEventListener("popstate", (event) => {
+        const route = event.state || { step: "start" };
+        if (route.step === "quiz") {
+          state.q = route.q || 0;
+          showQuiz();
+        } else if (route.step === "result") showResult();
+        else if (route.step === "offer") showOffer();
+        else showStart();
+      });
+
+      fillPrices();
+      restore();
+      setToday();
+      (function init() {
+        const hash = location.hash;
+        if (hash === "#offre") {
+          history.replaceState({ step: "offer" }, "", "#offre");
+          showOffer();
+        } else if (
+          hash === "#resultat" &&
+          Object.keys(state.answers).length === 5
+        ) {
+          history.replaceState({ step: "result" }, "", "#resultat");
+          showResult();
+        } else if (/^#q[0-4]$/.test(hash)) {
+          state.q = Number(hash.slice(2));
+          history.replaceState({ step: "quiz", q: state.q }, "", hash);
+          showQuiz();
+        } else {
+          history.replaceState(
+            { step: "start" },
+            "",
+            location.pathname + location.search,
+          );
+          showStart();
+        }
+      })();
+    </script>
+    <noscript>
+      <style>
+        #screen-start {
+          display: block;
+        }
+        .btn {
+          pointer-events: none;
+        }
+      </style>
+      <p class="wrap" style="padding: 24px 18px">
+        Activez JavaScript pour lancer le diagnostic et la vidéo.
+      </p>
+    </noscript>
+  </body>
+</html>
