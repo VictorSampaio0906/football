@@ -31,21 +31,40 @@
     />
     <!-- Meta Pixel Code -->
     <script>
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "https://connect.facebook.net/en_US/fbevents.js",
+      );
       fbq.disablePushState = true;
-      fbq('set', 'autoConfig', false, '3362143557329995');
-      fbq('init', '3362143557329995');
-      fbq('track', 'PageView');
+      fbq("set", "autoConfig", false, "3362143557329995");
+      fbq("init", "3362143557329995");
+      fbq("track", "PageView");
     </script>
-    <noscript><img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=3362143557329995&ev=PageView&noscript=1"
+    <noscript
+      ><img
+        height="1"
+        width="1"
+        style="display: none"
+        src="https://www.facebook.com/tr?id=3362143557329995&ev=PageView&noscript=1"
     /></noscript>
     <!-- End Meta Pixel Code -->
     <style>
@@ -1190,7 +1209,8 @@
             <p class="meta">
               Objectif : conserver sous pression, sortir en trois passes.
             </p>
-          </article>˜
+          </article>
+          ˜
           <article class="sheet">
             <div class="sheet-top"><span>Séance 187</span><span>U17</span></div>
             <h3>Finition en course</h3>
@@ -1248,7 +1268,7 @@
                 </p>
               </article>
               <article class="bonus">
-                <span class="tag">Offert · valeur 39&nbsp;€</span>
+                <span class="tag">Offert · valeur 17&nbsp;€</span>
                 <h3>50 exercices physiques avec ballon</h3>
                 <p class="muted">
                   La condition physique sans envoyer les joueurs faire des tours
@@ -1483,11 +1503,11 @@
         email: "contact@votredomaine.fr",
         checkoutSimple: "https://pay.hotmart.com/V108739565T?checkoutMode=10",
         checkoutComplet: "https://pay.hotmart.com/K108739657Q?checkoutMode=10",
-        prixSimple: "14,90\u00a0€",
-        ancreSimple: "49,90\u00a0€",
+        prixSimple: "8,97\u00a0€",
+        ancreSimple: "27,90\u00a0€",
         offSimple: "−70 %",
-        prixComplet: "37,90\u00a0€",
-        ancreComplet: "97,90\u00a0€",
+        prixComplet: "17,90\u00a0€",
+        ancreComplet: "37,90\u00a0€",
         offComplet: "−61 %",
       };
 
@@ -1679,11 +1699,7 @@
           kicker: "Niveau débloqué · " + level.name,
           title: READ_TITLES[a.blocage],
           text:
-            "Pour " +
-            cat +
-            ", " +
-            READ_OPEN[a.blocage] +
-            READ_TIME[a.temps],
+            "Pour " + cat + ", " + READ_OPEN[a.blocage] + READ_TIME[a.temps],
           points: [READ_PAIN[a.blocage], READ_USAGE[a.usage], READ_GOAL[a.but]],
           cta: "Voir les séances " + CATS[a.cat].short,
           micro: "Une courte vidéo, faite pour " + cat + ".",
@@ -1911,7 +1927,8 @@
           .join("");
         animateScore(score);
         launchConfetti();
-        $("#live").textContent = reading.title + " Indice " + score + " sur 100.";
+        $("#live").textContent =
+          reading.title + " Indice " + score + " sur 100.";
       }
       function animateScore(target) {
         const run = ++scoreRun;
@@ -1969,7 +1986,12 @@
                   "translate3d(" + dx + "px,112vh,0) rotate(" + rot + "deg)",
               },
             ],
-            { duration: duration, delay: delay, easing: "linear", fill: "forwards" },
+            {
+              duration: duration,
+              delay: delay,
+              easing: "linear",
+              fill: "forwards",
+            },
           );
         }
         document.body.appendChild(layer);
